@@ -6,6 +6,17 @@
         android:allowBackup="false"
         android:supportsRtl="true">
 
+        <activity
+            android:name="com.example.tamquocauto.MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
     </application>
 
 </manifest>
